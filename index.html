@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonatan Wossen - Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto', sans-serif; background: #f4f4f4; color: #333; line-height: 1.6; }
+    header { background: #4CAF50; color: white; padding: 60px 20px; text-align: center; }
+    header h1 { font-size: 3em; margin-bottom: 10px; }
+    header p { font-size: 1.2em; }
+    nav { display: flex; justify-content: center; gap: 20px; background: #333; }
+    nav a { color: white; text-decoration: none; padding: 15px; display: block; }
+    nav a:hover { background: #4CAF50; }
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #4CAF50; text-align: center; margin-bottom: 40px; }
+    .projects { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .project { background: white; padding: 20px; border-radius: 10px; width: 280px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .project:hover { transform: translateY(-5px); }
+    .project img { width: 100%; border-radius: 10px; }
+    footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    .contact a { color: #4CAF50; text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+    @media(max-width: 768px){ .projects { flex-direction: column; align-items: center; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Jonatan Wossen</h1>
+  <p>Expert Web Developer | HTML, CSS, JavaScript, React</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Hello! I’m Jonatan, a passionate web developer. I create modern, responsive websites that look amazing on any device. I specialize in HTML, CSS, JavaScript, and React. My goal is to help businesses and individuals have a professional online presence.</p>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <img src="https://via.placeholder.com/280x150.png?text=Landing+Page" alt="Landing Page">
+      <h3>Landing Page</h3>
+      <p>A sleek landing page with responsive design and smooth animations.</p>
+    </div>
+    <div class="project">
+      <img src="https://via.placeholder.com/280x150.png?text=Portfolio+Site" alt="Portfolio Site">
+      <h3>Portfolio Website</h3>
+      <p>Professional portfolio to showcase skills, projects, and experience.</p>
+    </div>
+    <div class="project">
+      <img src="https://via.placeholder.com/280x150.png?text=Business+Website" alt="Business Website">
+      <h3>Business Website</h3>
+      <p>Custom small business website with responsive layout and contact form.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p class="contact">📧 Email: <a href="mailto:jonatanwossen@gmail.com">jonatan@example.com</a></p>
+  <p class="contact">💼 Fiverr: <a href="https://www.fiverr.com/">My Fiverr Profile</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Jonatan Wossen | Web Developer</p>
+</footer>
+
+</body>
+</html>
+
+
